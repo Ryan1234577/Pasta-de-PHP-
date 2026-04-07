@@ -1,0 +1,12 @@
+body{
+pointer-events: auto !important;
+background-size: 100% !important;
+opacity: 0.90 !important;
+background-position: 0 0 !important;
+background-image: url(https://i.pinimg.com/1200x/3a/e8/e2/3ae8e2c1e5e2914be3cf0f00f09c34a4.jpg);
+content: '';
+position: absolute;
+z-index: 999;
+width: 100%;
+background-repeat: no-repeat;
+}

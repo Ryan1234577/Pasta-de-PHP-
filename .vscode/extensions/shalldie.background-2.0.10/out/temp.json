@@ -1,0 +1,3 @@
+{
+  "example": "```\n\"images\": [\n  // 在线图片，只允许 `https` 协议\n  \"https://hostname/online.jpg\",\n  // 本地图片\n  \"file:///local/path/img.jpeg\",\n  \"/home/xie/downloads/img.gif\",\n  \"C:/Users/xie/img.bmp\",\n  \"D:\\\\downloads\\\\images\\\\img.webp\",\n  // 文件夹\n  \"/home/xie/images\"\n]\n```"
+}

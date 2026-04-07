@@ -1,0 +1,20 @@
+00:00:01.079563 VirtualBox GUI VM Selector Window 7.2.4 r170995 win.amd64 (Oct 17 2025 12:31:09) release log
+00:00:01.079565 Log opened 2026-04-07T16:35:08.755719900Z
+00:00:01.079565 Build Type: release
+00:00:01.079566 OS Product: Windows 11
+00:00:01.079635 OS Release: 10.0.26100.8037
+00:00:01.079636 OS Service Pack: 
+00:00:01.136835 DMI Product Name: 30GUSG2M00
+00:00:01.142473 DMI Product Version: ThinkStation P3 Tower
+00:00:01.142479 Firmware type: UEFI
+00:00:01.142752 Secure Boot: Disabled
+00:00:01.142757 Host RAM: 32391MB (31.6GB) total, 23889MB (23.3GB) available
+00:00:01.142760 Executable: C:\Program Files\Oracle\VirtualBox\VirtualBox.exe
+00:00:01.142760 Process ID: 18920
+00:00:01.142760 Package type: WINDOWS_64BITS_GENERIC
+00:00:01.142761 Windows Features:
+00:00:01.142761   Core Isolation (Memory Integrity): ENABLED
+00:00:01.142875 Qt version: 6.8.0
+00:00:01.143295 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:01.156955 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:01.791657 GUI: UIMediumEnumerator: Medium-enumeration finished!
